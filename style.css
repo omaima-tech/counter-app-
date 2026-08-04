@@ -76,3 +76,14 @@ button {
 }
 
 
+@media (max-width: 480px) {
+    .btn {
+        flex-direction: column; 
+        gap: 10px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
